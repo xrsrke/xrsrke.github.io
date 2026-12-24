@@ -11,7 +11,7 @@
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
             --night-top: #101727;
@@ -19,8 +19,8 @@
             --night-bot: #272034;
             --paper: #fdf8ef;
             --paper-edge: #f3e8d2;
-            --ink: #2c2420;
-            --ink-soft: #5c4e46;
+            --ink: #27222b;
+            --ink-soft: #564a46;
             --crimson: #a5283a;
             --crimson-dark: #7d1b29;
             --pine: #2a543c;
@@ -48,7 +48,7 @@
             min-height: 100dvh;
             background: radial-gradient(ellipse at 50% 0%, #243356 0%, var(--night-mid) 45%, var(--night-top) 100%);
             color: var(--ink);
-            font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+            font-family: 'Caveat', 'Dancing Script', cursive;
             overflow-x: hidden;
             position: relative;
             display: flex;
@@ -429,13 +429,20 @@
             background:
                 radial-gradient(circle at 0% 0%, rgba(214, 167, 86, 0.09), transparent 36%),
                 radial-gradient(circle at 100% 100%, rgba(165, 40, 58, 0.06), transparent 38%),
+                repeating-linear-gradient(
+                    180deg,
+                    transparent 0px,
+                    transparent 35px,
+                    rgba(176, 148, 112, 0.12) 35px,
+                    rgba(176, 148, 112, 0.12) 36px
+                ),
                 linear-gradient(180deg, #fffcf6 0%, var(--paper) 60%, #f8efde 100%);
             border-radius: 14px;
             padding: clamp(28px, 6vw, 56px) clamp(22px, 6vw, 54px);
             box-shadow:
                 0 28px 60px rgba(7, 10, 20, 0.55),
                 0 0 0 1px rgba(214, 167, 86, 0.35),
-                inset 0 0 0 8px rgba(255, 252, 246, 0.7),
+                inset 0 0 0 8px rgba(255, 252, 246, 0.72),
                 inset 0 0 0 9px rgba(214, 167, 86, 0.25);
             overflow: hidden;
         }
@@ -502,31 +509,38 @@
         }
 
         .letter-body {
-            font-size: clamp(1.16rem, 3.8vw, 1.32rem);
-            line-height: 1.78;
+            font-family: 'Caveat', 'Dancing Script', cursive;
+            font-size: clamp(1.42rem, 5vw, 1.66rem);
+            font-weight: 500;
+            line-height: 1.52;
+            letter-spacing: 0.01em;
             color: var(--ink);
         }
 
         .salutation {
             font-family: 'Dancing Script', cursive;
-            font-size: clamp(1.7rem, 5.5vw, 2.1rem);
+            font-size: clamp(1.85rem, 6vw, 2.3rem);
             color: var(--crimson);
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             font-weight: 600;
+            display: inline-block;
+            transform: rotate(-1deg);
         }
 
         .letter-body p {
-            margin-bottom: 18px;
+            margin-bottom: 16px;
             text-wrap: pretty;
         }
 
         .letter-body p.highlight-quote {
-            font-style: italic;
+            font-family: 'Caveat', cursive;
+            font-size: clamp(1.48rem, 5.2vw, 1.72rem);
+            font-weight: 600;
             color: var(--pine);
             border-left: 2.5px solid var(--gold);
-            padding: 4px 0 4px 16px;
-            margin: 22px 0;
-            background: rgba(214, 167, 86, 0.06);
+            padding: 6px 12px 6px 16px;
+            margin: 20px 0;
+            background: rgba(214, 167, 86, 0.08);
             border-radius: 0 8px 8px 0;
         }
 
@@ -561,19 +575,22 @@
         }
 
         .closing-phrase {
-            font-size: clamp(1.14rem, 3.6vw, 1.26rem);
-            font-style: italic;
+            font-family: 'Caveat', cursive;
+            font-size: clamp(1.42rem, 4.8vw, 1.62rem);
+            font-weight: 500;
             color: var(--ink-soft);
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
 
         .signature {
             font-family: 'Dancing Script', cursive;
-            font-size: clamp(2.1rem, 6.5vw, 2.65rem);
-            font-weight: 600;
+            font-size: clamp(2.35rem, 7vw, 2.95rem);
+            font-weight: 700;
             color: var(--crimson);
-            line-height: 1.1;
-            padding-right: 4px;
+            line-height: 1.05;
+            padding-right: 6px;
+            transform: rotate(-3deg);
+            display: inline-block;
         }
 
         /* ==================== FRENCH PAPILLOTES SECTION ==================== */
@@ -585,10 +602,12 @@
         }
 
         .ps-text {
-            font-size: clamp(1rem, 3.3vw, 1.1rem);
-            font-style: italic;
+            font-family: 'Caveat', cursive;
+            font-size: clamp(1.26rem, 4.4vw, 1.44rem);
+            font-weight: 500;
             color: var(--ink-soft);
             margin-bottom: 18px;
+            line-height: 1.4;
         }
 
         .papillotes-grid {
@@ -636,7 +655,7 @@
         }
 
         .papillote-message {
-            min-height: 62px;
+            min-height: 68px;
             background: rgba(42, 84, 60, 0.06);
             border: 1px solid rgba(42, 84, 60, 0.18);
             border-radius: 10px;
@@ -644,8 +663,10 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: clamp(1.02rem, 3.4vw, 1.14rem);
-            font-style: italic;
+            font-family: 'Caveat', cursive;
+            font-size: clamp(1.28rem, 4.4vw, 1.48rem);
+            font-weight: 500;
+            line-height: 1.38;
             color: var(--pine);
             transition: opacity 0.3s ease;
         }
